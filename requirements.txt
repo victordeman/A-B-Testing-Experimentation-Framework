@@ -1,0 +1,6 @@
+numpy
+scipy
+pandas
+pymc
+dash
+plotly
